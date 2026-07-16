@@ -11,11 +11,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 
-/* ---------------------------------------------------------------
-   EDITE AQUI: links, descrições e projetos.
-   Tudo que estiver marcado com "// TODO" é placeholder e precisa
-   ser confirmado por você antes de publicar.
----------------------------------------------------------------- */
+
 
 const LINKS = {
   github: "https://github.com/GabrielSimioni12",
@@ -31,7 +27,7 @@ const PROJECTS = [
     move: "01",
     name: "Fennec",
     stack: "React · JavaScript",
-    image: "/images/fennec.png", // TODO: coloque um print/screenshot do projeto em public/images/
+    image: "/images/fennec.png", 
     description:
       "Landing page institucional para a Fennec Consultoria Empresarial, com apresentação da marca, gráfico de crescimento e indicadores (clientes atendidos, anos de experiência, satisfação).",
     demo: "https://fennec-rouge.vercel.app/",
@@ -41,7 +37,7 @@ const PROJECTS = [
     move: "02",
     name: "Nexus Orbital",
     stack: "JavaScript (vanilla)",
-    image: "/images/nexus-orbital.png", // TODO: coloque um print/screenshot do projeto em public/images/
+    image: "/images/nexus-orbital.png", 
     description:
       "Painel de controle de missão espacial simulado: telemetria em tempo real, navegação orbital interativa e registro de tripulação. Projeto acadêmico desenvolvido para a FIAP Space Agency.",
     demo: "https://nexus-orbital-centro-de-controle-da.vercel.app/",
@@ -51,9 +47,9 @@ const PROJECTS = [
     move: "03",
     name: "AniStream",
     stack: "Front-End",
-    image: "/images/anistream.png", // TODO: coloque um print/screenshot do projeto em public/images/
+    image: "/images/anistream.png", 
     description:
-      "Clone de plataforma de streaming de anime, inspirado na Crunchyroll, com foco em reprodução fiel de layout, catálogo e navegação.", // TODO: ajuste a descrição se quiser
+      "Clone de plataforma de streaming de anime, inspirado na Crunchyroll, com foco em reprodução fiel de layout, catálogo e navegação.", 
     demo: "https://ani-stream-eight.vercel.app/",
     repo: "https://github.com/GabrielSimioni12/AniStream",
   },
@@ -61,7 +57,7 @@ const PROJECTS = [
     move: "04",
     name: "Deluxe Cars — Ferrari",
     stack: "Next.js",
-    image: "/images/deluxe-cars.png", // TODO: coloque um print/screenshot do projeto em public/images/
+    image: "/images/deluxe-cars.png", 
     description:
       "Site institucional/showcase inspirado na Ferrari, construído em Next.js: catálogo de modelos, seção de herança da marca e player de áudio do motor.",
     demo: "https://deluxe-cars-nextjs-ccv2-jade.vercel.app/",
@@ -71,7 +67,7 @@ const PROJECTS = [
     move: "05",
     name: "Cardápio Pizzaria",
     stack: "Front-End",
-    image: "/images/cardapio-pizzaria.png", // TODO: coloque um print/screenshot do projeto em public/images/
+    image: "/images/cardapio-pizzaria.png", 
     description:
       "Cardápio digital interativo para pizzaria, com carrinho de compras, categorias de pizzas salgadas, doces e bebidas, e simulação de pedido. Projeto freelancer.",
     demo: "https://cardapio-pizzaria-ochre.vercel.app/",
@@ -81,7 +77,7 @@ const PROJECTS = [
     move: "06",
     name: "Reaper Game Cursor",
     stack: "JavaScript",
-    image: "/images/reaper-game-cursor.png", // TODO: coloque um print/screenshot do projeto em public/images/
+    image: "/images/reaper-game-cursor.png",
     description:
       "Cursor interativo em formato de criatura articulada (estilo réptil), que segue o movimento do mouse com animação esquelética em canvas/JavaScript.",
     demo: "https://reaper-game-cursor-2-masterizado.vercel.app/",
@@ -91,7 +87,7 @@ const PROJECTS = [
     move: "07",
     name: "OpenWeather-TS",
     stack: "TypeScript",
-    image: "/images/openweather-ts.png", // TODO: coloque um print/screenshot do projeto em public/images/
+    image: "/images/openweather-ts.png",
     description:
       "Weather.TS — assistente de previsão do tempo com busca por cidade, construído em TypeScript.",
     demo: "https://open-wheater-ts.vercel.app/",
